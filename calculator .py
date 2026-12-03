@@ -5,5 +5,6 @@ print ( "Result:", result )
 #Subtraction
 result2 = num1 - num2
 print ("Subtraction:", result2)
-
+result3 = num1 * num2
+print(" Multiplication:"),result3
 
