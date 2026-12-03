@@ -4,6 +4,6 @@ result = num1 + num2
 print ( "Result:", result )
 #Subtraction
 result2 = num1 - num2
-print ("Subtraction:", num2)
+print ("Subtraction:", result2)
 
 
