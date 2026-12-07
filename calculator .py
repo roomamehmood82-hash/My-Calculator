@@ -14,5 +14,6 @@ print (" 2. Subtraction ")
 print (" 3. Multiplication")
 print (" 4. Division")
 choice = input ( choose an operation (1-4):")
-
-
+if choice == "1":
+  print ( "Addition:" num1+ num2)
+  
