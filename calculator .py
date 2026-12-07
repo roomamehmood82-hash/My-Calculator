@@ -15,5 +15,18 @@ print (" 3. Multiplication")
 print (" 4. Division")
 choice = input ( choose an operation (1-4):")
 if choice == "1":
-  print ( "Addition:" num1+ num2)
+  print ( "Addition:", num1+ num2)
+elif choice ==  "2":
+  print ("Subtraction:",num1- num2)
+elif choice =="3":
+  print ( " Multilpication:", num1*num2)
+elif choice == "4":
+  if num2 !=0:
+  print ( "Division :", num1/num2 )
+  else :
+  print ( "cannot be divide by zero" )
+else :
+print: ("Invalid choice")
+
+
   
