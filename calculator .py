@@ -9,3 +9,10 @@ result3 = num1 * num2
 print(" Multiplication:",result3)
 result4 = num1 / num2
 print (" Division:", result4)
+print ( " 1. Addition")
+print (" 2. Subtraction ")
+print (" 3. Multiplication")
+print (" 4. Division")
+choice = input ( choose an operation (1-4):")
+
+
