@@ -27,6 +27,10 @@ elif choice == "4":
   print ( "cannot be divide by zero" )
 else :
 print: ("Invalid choice")
+def "greet"()
+ print (" Welcome to my calculator")
+greet()
+
 
 
   
