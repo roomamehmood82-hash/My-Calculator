@@ -27,9 +27,33 @@ elif choice == "4":
   print ( "cannot be divide by zero" )
 else :
 print: ("Invalid choice")
-def "greet"()
+def "greet"():
  print (" Welcome to my calculator")
 greet()
+def add (a, b):
+  return a+b 
+result = add (10, 5)
+print (result)
+def subtract (a, b):
+return a_b
+result = subtract (10, 5)
+print (result)
+def multiply (a, b):
+return a*b
+result = multiply (10, 5)
+print (result)
+def division (a, b):
+  if b!= 0:
+return (a/b)
+ else :
+return " Canot divide by zero"
+result = divide (10, 5)
+print (result)
+
+
+
+
+
 
 
 
