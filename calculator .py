@@ -49,6 +49,13 @@ return (a/b)
 return " Canot divide by zero"
 result = divide (10, 5)
 print (result)
+def get_numbers():
+  a= float (input("Enter the first number:" ))
+  b= float (input("Enter the second number:")):
+return a, b
+num1, num2 = get_numbers():
+print (num1, num2) 
+
 
 
 
