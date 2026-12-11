@@ -55,6 +55,29 @@ def get_numbers():
 return a, b
 num1, num2 = get_numbers():
 print (num1, num2) 
+def calculates ( a, b choice):
+  if choice == "1":
+return a+b
+elif choice == "2":
+return a-b
+elif choice == "3":
+return a*b
+elif choice == "4":
+if b != 0:
+  return a/b 
+else :
+return (cannot divide by zero )
+else:
+return (invalid choice)
+num1, num2 = get_numbers():
+print ("1. Addition")
+       print ("2. Subtraction")
+       print ("3. Multiply")
+       print ("4. Divide")
+choice = input("choose an operstion:")
+result = calculate ( num1, num2, choice )
+print ("Result":,result)
+
 
 
 
